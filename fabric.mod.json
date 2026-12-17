@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "locatorbar",
+	"version": "${version}",
+	"name": "Locator Bar Mod",
+	"description": "Radar en forma de barra localizadora: muestra a otros jugadores (nombre y cara de su skin) hasta 50.000 bloques de distancia. Compatible con SkinRestorer.",
+	"authors": ["Tu nombre"],
+	"license": "MIT",
+	"icon": "assets/locatorbar/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.locatorbar.LocatorBarMod"],
+		"client": ["com.locatorbar.client.LocatorBarClient"],
+		"modmenu": ["com.locatorbar.client.ModMenuIntegration"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
